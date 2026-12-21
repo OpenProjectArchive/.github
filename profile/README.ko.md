@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://github.com/OpenProjectArchive">English</a>
-  &nbsp; | &nbsp;
-  <strong>한국어</strong>
+  <img src="https://raw.githubusercontent.com/OpenProjectArchive/.github/HEAD/assets/banner.png" alt="OpenProjectArchive — Projects worth keeping. Ideas worth sharing." width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OpenProjectArchive/.github/HEAD/assets/banner.png" alt="OpenProjectArchive — Projects worth keeping. Ideas worth sharing." width="100%" />
+  <a href="https://github.com/OpenProjectArchive">English <sub>en</sub></a>
+  &nbsp; · &nbsp;
+  <strong>한국어</strong> <sub>kr</sub>
 </p>
 
 <p align="center">
