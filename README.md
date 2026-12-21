@@ -1,8 +1,9 @@
 # OpenProjectArchive · Organization Profile
 
-OpenProjectArchive 조직 소개 화면을 관리하는 저장소입니다.
+Profile content and visual assets for the OpenProjectArchive organization.
 
-- `profile/README.md`: 조직 Overview에 표시되는 소개글
-- `assets/banner.png`: 소개 화면 배너
+- `profile/README.md`: default organization profile in English
+- `profile/README.ko.md`: Korean version
+- `assets/banner.png`: shared profile banner
 
-[조직 프로필 보기](https://github.com/OpenProjectArchive)
+[View the organization profile](https://github.com/OpenProjectArchive) · [한국어](profile/README.ko.md)
